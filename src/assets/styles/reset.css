@@ -16,7 +16,6 @@ h3 {
 body {
   background-color: grey;
   font-family: "Noto Sans", "Inter", sans-serif;
-  align-items: center;
 }
 
 .container {
@@ -26,7 +25,7 @@ body {
 }
 
 :root,
-.dark-theme {
+.light-theme {
   --max-width-mobile: 375px;
   --max-width-tablet: 900px;
   --max-width-desktop: 1200px;
