@@ -2,11 +2,11 @@ import { Sun, Moon } from "lucide-react";
 export default function DarkTheme() {
   return (
     <div className="dark-light-themes">
-      <button>
-        <Sun className="icon" />
+      <button className="sun">
+        <Sun className="icon icon-sun" />
       </button>
-      <button>
-        <Moon className="icon" />
+      <button className="moon">
+        <Moon className="icon icon-moon" />
       </button>
     </div>
   );

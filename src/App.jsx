@@ -12,25 +12,31 @@ import "./assets/styles/reset.css";
 import "./assets/styles/index.css";
 import "./assets/styles/header.css";
 import "./assets/styles/modalMenu.css";
+import "./assets/styles/themes.css";
 
 // import scripts
 import { tabs, links } from "./assets/scripts/data.js";
 
 // import Images/Icons
 import logo from "./assets/icons/logo.jpg";
+import redLogo from "./assets/icons/logo-theme-red.png";
+import blueLogo from "./assets/icons/logo-theme-blue.png";
 import { useState } from "react";
 import { Form } from "lucide-react";
 
 function App() {
   const [isMenuOPen, setIsMenuOPen] = useState(false);
+  const [activeColoredBtn, setActiveColoredBtn] = useState("green-theme");
 
   const hideMenuBtnClass = clsx(
     isMenuOPen ? "hide-menu-btn" : "menu-btn show-menu-btn",
   );
 
+  const containerClass = clsx("container", "light-theme", activeColoredBtn);
+
   return (
     <>
-      <div className="container light-theme-green light-theme">
+      <div className={containerClass}>
         <header>
           <div className="brand">
             <img src={logo} alt="tripadvsory logo" />
@@ -49,6 +55,8 @@ function App() {
                 links={links}
                 isMenuOPen={isMenuOPen}
                 setIsMenuOPen={setIsMenuOPen}
+                activeColoredBtn={activeColoredBtn}
+                setActiveColoredBtn={setActiveColoredBtn}
               />
             )}
           </div>
