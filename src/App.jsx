@@ -1,3 +1,9 @@
+// React
+import { Menu } from "lucide-react";
+
+// import Components
+import Navbar from "./components/Navbar";
+
 // Import styles
 import "./assets/styles/reset.css";
 import "./assets/styles/index.css";
@@ -15,6 +21,9 @@ function App() {
             <img src={logo} alt="tripadvsory logo" />
             <h1>tripadvsory</h1>
           </div>
+          <button className="menu-btn">
+            <Menu />
+          </button>
           <div className="animated-border"></div>
         </header>
       </div>

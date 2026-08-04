@@ -13,6 +13,10 @@ h3 {
   list-style: none;
 }
 
+button {
+  border: none;
+  font-family: "Noto Sans", "Inter", sans-serif;
+}
 body {
   background-color: grey;
   font-family: "Noto Sans", "Inter", sans-serif;
