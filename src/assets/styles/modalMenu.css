@@ -8,7 +8,7 @@
   top: 0;
   left: 50%;
   transform: translate(-50%, 37%);
-  grid-template-areas: "tabs links close";
+  grid-template-areas: "tabs links close" "tabs themes themes";
   border-radius: 1rem;
 }
 
@@ -32,6 +32,8 @@
   margin-top: 0.5rem;
   margin-right: 0.5rem;
 }
+
+/* lists */
 
 .tabList {
   padding-top: 1rem;
@@ -62,13 +64,73 @@
   display: flex;
   flex-direction: column;
   grid-area: links;
-  justify-content: center;
+  justify-content: start;
   padding-top: 1rem;
-  padding-left: 3rem;
-  gap: 1rem;
+  padding-left: 1rem;
 }
 .linkList a {
   font-size: 0.8rem;
   color: var(--primary-color);
   gap: 0.5rem;
+}
+
+/* themes */
+
+.themes-btn {
+  grid-area: themes;
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  gap: 1rem;
+}
+
+.dark-light-themes {
+  margin-left: 1rem;
+  width: 4rem;
+  background-color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2rem;
+  box-shadow: 2px 2px 4px var(--primary-color);
+}
+
+.colored-themes {
+  grid-area: ctheme;
+  width: 4rem;
+  background-color: var(--secondary-color);
+  display: flex;
+  gap: 0.6rem;
+}
+
+.dark-light-themes button {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+}
+
+.colored-themes div {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dark-light-themes button:nth-child(1) {
+  background-color: var(--secondary-color);
+}
+
+.dark-light-themes button:nth-child(2) {
+  background-color: var(--primary-color);
+}
+
+.colored-themes div:nth-child(1) {
+  background-color: red;
+}
+
+.colored-themes div:nth-child(2) {
+  background-color: green;
+}
+.colored-themes div:nth-child(3) {
+  background-color: blue;
 }

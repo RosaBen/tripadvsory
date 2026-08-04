@@ -1,4 +1,4 @@
-import clsx from "clsx";
+import { Sun, Moon } from "lucide-react";
 
 export default function ModalMenu({ tabs, links, isMenuOPen, setIsMenuOPen }) {
   const tabList = tabs.map((tab) => {
@@ -29,6 +29,21 @@ export default function ModalMenu({ tabs, links, isMenuOPen, setIsMenuOPen }) {
     <div className="modal-menu">
       <div className="tabList">{tabList}</div>
       <div className="linkList">{linkList}</div>
+      <div className="themes-btn">
+        <div className="dark-light-themes">
+          <button>
+            <Sun className="icon" />
+          </button>
+          <button>
+            <Moon className="icon" />
+          </button>
+        </div>
+        <div className="colored-themes">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+      </div>
       <button className="close-btn" onClick={() => setIsMenuOPen(!isMenuOPen)}>
         X
       </button>
