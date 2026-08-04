@@ -1,6 +1,7 @@
 :root,
 .light-theme {
   --border-dark: #0f1729;
+  --header-font-family: "icomoon", "Inter", sans-serif;
 }
 
 /* .dark-theme{
@@ -10,6 +11,7 @@
 .light-theme-green {
   --primary-color: #1fe066;
   --secondary-color: #0f1729;
+  --tertiary-color: #f8fafc;
   --border: #dcfce7;
   --bg-gradient: linear-gradient(
     45deg,

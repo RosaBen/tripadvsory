@@ -24,6 +24,8 @@ header {
 .brand h1 {
   text-transform: uppercase;
   color: var(--secondary-color);
+  letter-spacing: 3px;
+  font-family: var(--header-font-family);
 }
 
 /* Border animation */
@@ -57,4 +59,8 @@ header {
   width: 2rem;
   padding: 0.2rem;
   border-radius: 0.5rem;
+}
+
+.hide-menu-btn {
+  display: none;
 }

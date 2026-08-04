@@ -16,7 +16,14 @@ h3 {
 button {
   border: none;
   font-family: "Noto Sans", "Inter", sans-serif;
+  cursor: pointer;
 }
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
 body {
   background-color: grey;
   font-family: "Noto Sans", "Inter", sans-serif;
