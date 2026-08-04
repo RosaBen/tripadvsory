@@ -1,3 +1,5 @@
+import clsx from "clsx";
+
 export default function ModalMenu({ tabs, links, isMenuOPen, setIsMenuOPen }) {
   const tabList = tabs.map((tab) => {
     const IconComponent = tab.icon;
@@ -22,6 +24,7 @@ export default function ModalMenu({ tabs, links, isMenuOPen, setIsMenuOPen }) {
       </a>
     );
   });
+
   return (
     <div className="modal-menu">
       <div className="tabList">{tabList}</div>

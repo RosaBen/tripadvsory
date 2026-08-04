@@ -24,7 +24,10 @@ import { Form } from "lucide-react";
 function App() {
   const [isMenuOPen, setIsMenuOPen] = useState(false);
 
-  const menuBtnClass = clsx(isMenuOPen ? "hide-menu-btn" : "menu-btn");
+  const hideMenuBtnClass = clsx(
+    isMenuOPen ? "hide-menu-btn" : "menu-btn show-menu-btn",
+  );
+
   return (
     <>
       <div className="container light-theme-green light-theme">
@@ -35,7 +38,7 @@ function App() {
           </div>
           <div className="navbar-menu">
             <button
-              className={menuBtnClass}
+              className={hideMenuBtnClass}
               onClick={() => setIsMenuOPen(!isMenuOPen)}
             >
               <Menu />
