@@ -4,6 +4,7 @@
 }
 
 .green-theme-dark {
+  --main-section: #0f1729;
   --menu-btn: #1cce5e;
   --icon: #0f1729;
   --bg-close: #1cce5e;
@@ -28,6 +29,7 @@
 }
 
 .red-theme-dark {
+  --main-section: #841515;
   --menu-btn: #f09d9d;
   --icon: #ffffff;
   --shadow: -4px 0px 4px #841515;
@@ -51,6 +53,7 @@
   );
 }
 .blue-theme-dark {
+  --main-section: #0e3995;
   --menu-btn: #9cb3f2;
   --icon: #ffffff;
   --bg-close: #0e3995;
@@ -75,6 +78,7 @@
 }
 
 .green-theme {
+  --main-section: #ffffff;
   --icon: #1cce5e;
   --bg-close: #ffffff;
   --bg-header: #ffffff;
@@ -100,6 +104,7 @@
 }
 
 .red-theme {
+  --main-section: #ffffff;
   --icon: #f09d9d;
   --bg-close: #ffffff;
   --bg-header: #ffffff;
@@ -124,6 +129,7 @@
   );
 }
 .blue-theme {
+  --main-section: #ffffff;
   --tertiary-color: #f8fafc;
   --icon: #9cb3f2;
   --bg-close: #ffffff;
