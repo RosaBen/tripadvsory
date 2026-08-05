@@ -9,7 +9,7 @@
 .dark-light-themes {
   margin-left: 1rem;
   width: 4rem;
-  background-color: var(--primary-color);
+  background-color: var(--bg-d-l-theme);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -47,7 +47,7 @@
 }
 
 .moon {
-  background-color: var(--primary-color);
+  background-color: var(--bg-d-l-theme);
 }
 
 #red {

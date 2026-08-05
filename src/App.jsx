@@ -27,12 +27,13 @@ import { Form } from "lucide-react";
 function App() {
   const [isMenuOPen, setIsMenuOPen] = useState(false);
   const [activeColoredBtn, setActiveColoredBtn] = useState("green-theme");
+  const [activateDarkLightTheme, setActivateDarkLightTheme]= useState("light-theme")
 
   const hideMenuBtnClass = clsx(
     isMenuOPen ? "hide-menu-btn" : "menu-btn show-menu-btn",
   );
 
-  const containerClass = clsx("container", "light-theme", activeColoredBtn);
+  const containerClass = clsx("container", activateDarkLightTheme, activeColoredBtn);
 
   return (
     <>
@@ -57,6 +58,8 @@ function App() {
                 setIsMenuOPen={setIsMenuOPen}
                 activeColoredBtn={activeColoredBtn}
                 setActiveColoredBtn={setActiveColoredBtn}
+                activateDarkLightTheme={activateDarkLightTheme}
+                setActivateDarkLightTheme={setActivateDarkLightTheme}
               />
             )}
           </div>

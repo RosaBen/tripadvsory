@@ -3,15 +3,18 @@
   --border-dark: #0f1729;
   --header-font-family: "icomoon", "Inter", sans-serif;
   --tertiary-color: #f8fafc;
+  --bg-d-l-theme: #ffffff;
+  --bg-header: #ffffff;
 }
 
-/* .dark-theme{
-
-} */
+.dark-theme {
+  --bg-d-l-theme: #0f1729;
+  --bg-header: #0f1729;
+}
 
 .green-theme {
-  --primary-color: #1fe066;
-  --secondary-color: #0f1729;
+  --primary-color: #0f1729;
+  --secondary-color: #1cce5e;
   --quaternary-color: #246655;
   --bg-theme: #0f1729;
   --bg-gradient: linear-gradient(

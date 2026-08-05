@@ -1,5 +1,5 @@
 header {
-  background-color: var(--primary-color);
+  background-color: var(--bg-header);
   position: relative;
   display: flex;
   align-items: center;

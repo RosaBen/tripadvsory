@@ -22,7 +22,7 @@
 .close-btn {
   width: 1.5rem;
   height: 1.5rem;
-  background-color: var(--primary-color);
+  background-color: var(--bg-d-l-theme);
   font-weight: 700;
   border-radius: 50%;
   padding: 0.5rem;
