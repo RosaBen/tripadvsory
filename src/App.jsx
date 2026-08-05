@@ -1,122 +1,92 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+// Packages
+import { Menu } from "lucide-react";
+import clsx from "clsx";
+
+// import Components
+import ModalMenu from "./components/ModalMenu";
+import Navbar from "./components/Navbar";
+
+// Import styles/fonts
+import "./assets/styles/fonts.css";
+import "./assets/styles/reset.css";
+import "./assets/styles/index.css";
+import "./assets/styles/header.css";
+import "./assets/styles/modalMenu.css";
+import "./assets/styles/themes.css";
+
+// import scripts
+import { tabs, links } from "./assets/scripts/data.js";
+
+// import Images/Icons
+import logo from "./assets/icons/logo.jpg";
+import redLogo from "./assets/icons/logo-theme-red.png";
+import blueLogo from "./assets/icons/logo-theme-blue.png";
+import { useState } from "react";
+import { Form } from "lucide-react";
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [isMenuOPen, setIsMenuOPen] = useState(false);
+  const [activeColoredBtn, setActiveColoredBtn] = useState("green-theme");
+  const [isToggled, setIsToggled] = useState("light");
+
+  const hideMenuBtnClass = clsx(
+    isMenuOPen ? "hide-menu-btn" : "menu-btn show-menu-btn",
+  );
+
+  const containerClass = clsx(
+    "container",
+    isToggled === "dark"
+      ? `dark-theme ${activeColoredBtn}-dark`
+      : `light-theme ${activeColoredBtn}`,
+  );
+
+  let imgSrc;
+  switch (activeColoredBtn) {
+    case "red-theme":
+      imgSrc = redLogo;
+      break;
+
+    case "blue-theme":
+      imgSrc = blueLogo;
+      break;
+
+    default:
+      imgSrc = logo;
+  }
 
   return (
     <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
-
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
+      <div className={containerClass}>
+        <header>
+          <div className="brand">
+            <img src={imgSrc} alt="tripadvsory logo" />
+            <h1>tripadvsory</h1>
+          </div>
+          <div className="navbar-menu">
+            <button
+              className={hideMenuBtnClass}
+              onClick={() => setIsMenuOPen(!isMenuOPen)}
+            >
+              <Menu />
+            </button>
+            {isMenuOPen && (
+              <ModalMenu
+                tabs={tabs}
+                links={links}
+                isMenuOPen={isMenuOPen}
+                setIsMenuOPen={setIsMenuOPen}
+                activeColoredBtn={activeColoredBtn}
+                setActiveColoredBtn={setActiveColoredBtn}
+                toggled={isToggled}
+                setToggle={setIsToggled}
+              />
+            )}
+          </div>
+          <div className="animated-border"></div>
+        </header>
+      </div>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
