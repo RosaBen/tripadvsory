@@ -36,7 +36,7 @@ function App() {
   const containerClass = clsx(
     "container",
     isToggled === "dark"
-      ? `dark-theme ${activeColoredBtn}-dark ${activeColoredBtn}`
+      ? `dark-theme ${activeColoredBtn}-dark`
       : `light-theme ${activeColoredBtn}`,
   );
   return (

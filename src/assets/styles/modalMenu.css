@@ -2,7 +2,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   position: absolute;
-  background-color: var(--secondary-color);
+  background-color: var(--bg-modal);
   width: 330px;
   height: 160px;
   top: 0;
@@ -22,7 +22,7 @@
 .close-btn {
   width: 1.5rem;
   height: 1.5rem;
-  background-color: var(--bg-d-l-theme);
+  background-color: var(--bg-close);
   font-weight: 700;
   border-radius: 50%;
   padding: 0.5rem;
@@ -31,6 +31,7 @@
   justify-self: end;
   margin-top: 0.5rem;
   margin-right: 0.5rem;
+  color: var(--close-btn);
 }
 
 /* lists */
@@ -43,8 +44,8 @@
 }
 
 .tabList button {
-  background: var(--secondary-color);
-  color: var(--primary-color);
+  background: var(--bg-modal);
+  color: var(--text-modal);
   gap: 0.5rem;
   font-size: 0.8rem;
   grid-area: tablist;
@@ -70,6 +71,6 @@
 }
 .linkList a {
   font-size: 0.8rem;
-  color: var(--primary-color);
+  color: var(--text-modal);
   gap: 0.5rem;
 }

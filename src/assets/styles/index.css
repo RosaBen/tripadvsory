@@ -4,20 +4,19 @@
   --tertiary-color: #f8fafc;
 }
 
-.light-theme {
-  --bg-d-l-theme: #ffffff;
-  --bg-header: #ffffff;
-}
-
-.dark-theme {
-  --bg-d-l-theme: #0f1729;
-}
-
 .green-theme-dark {
+  --menu-btn: #1cce5e;
+  --icon: #0f1729;
+  --bg-close: #1cce5e;
   --bg-header: #0f1729;
-  --primary-color: #0f1729;
+  --close-btn: #ffffff;
+  --shadow: -4px 0px 4px #1cce5e;
+  --bg-d-l-theme: #1cce5e;
+  --title: #1cce5e;
+  --text-modal: #1cce5e;
   --secondary-color: #1cce5e;
-  --quaternary-color: #246655;
+  --bg-modal: #0f1729;
+  --primary-color: #0f1729;
   --bg-theme: #0f1729;
   --bg-gradient: linear-gradient(
     45deg,
@@ -30,10 +29,18 @@
 }
 
 .red-theme-dark {
+  --menu-btn: #f09d9d;
+  --icon: #ffffff;
+  --shadow: -4px 0px 4px #841515;
+  --bg-close: #841515;
+  --title: #ffffff;
   --bg-header: #841515;
-  --primary-color: #ffffff;
+  --close-btn: #ffffff;
+  --bg-d-l-theme: #841515;
+  --text-modal: #841515;
   --secondary-color: #f09d9d;
-  --quaternary-color: #841515;
+  --bg-modal: #ffffff;
+  --primary-color: #ffffff;
   --bg-theme: #f09d9d;
   --bg-gradient: linear-gradient(
     45deg,
@@ -45,10 +52,18 @@
   );
 }
 .blue-theme-dark {
+  --menu-btn: #9cb3f2;
+  --icon: #ffffff;
+  --bg-close: #0e3995;
+  --title: #ffffff;
+  --close-btn: #ffffff;
   --bg-header: #0e3995;
+  --text-modal: #0e3995;
+  --bg-d-l-theme: #0e3995;
+  --shadow: -4px 0px 4px #0e3995;
+  --secondary-color: #0e3995;
+  --bg-modal: #ffffff;
   --primary-color: #ffffff;
-  --secondary-color: #9cb3f2;
-  --quaternary-color: #0e3995;
   --bg-theme: #9cb3f2;
   --bg-gradient: linear-gradient(
     45deg,
@@ -61,9 +76,19 @@
 }
 
 .green-theme {
+  --icon: #1cce5e;
+  --bg-close: #ffffff;
+  --bg-header: #ffffff;
+  --bg-d-l-theme: #ffffff;
+  --shadow: 4px 0 4px #ffffff;
+  --title: #246655;
+  --close-btn: #246655;
   --primary-color: #0f1729;
+  --text-modal: #0f1729;
+  --menu-btn: #1cce5e;
   --secondary-color: #1cce5e;
-  --quaternary-color: #246655;
+  --bg-modal: #1cce5e;
+
   --bg-theme: #0f1729;
   --bg-gradient: linear-gradient(
     45deg,
@@ -76,9 +101,19 @@
 }
 
 .red-theme {
+  --icon: #f09d9d;
+  --bg-close: #ffffff;
+  --bg-header: #ffffff;
+  --bg-d-l-theme: #ffffff;
+  --shadow: 4px 0 4px #ffffff;
+  --title: #841515;
   --primary-color: #ffffff;
+  --close-btn: #841515;
+  --text-modal: #ffffff;
+  --menu-btn: #f09d9d;
   --secondary-color: #f09d9d;
-  --quaternary-color: #841515;
+  --bg-modal: #f09d9d;
+
   --bg-theme: #f09d9d;
   --bg-gradient: linear-gradient(
     45deg,
@@ -90,9 +125,19 @@
   );
 }
 .blue-theme {
+  --icon: #9cb3f2;
+  --bg-close: #ffffff;
+  --bg-header: #ffffff;
+  --bg-d-l-theme: #ffffff;
+  --shadow: 4px 0 4px #ffffff;
+  --title: #0e3995;
+  --close-btn: #0e3995;
   --primary-color: #ffffff;
+  --text-modal: #ffffff;
+  --menu-btn: #9cb3f2;
   --secondary-color: #9cb3f2;
-  --quaternary-color: #0e3995;
+  --bg-modal: #9cb3f2;
+
   --bg-theme: #9cb3f2;
   --bg-gradient: linear-gradient(
     45deg,

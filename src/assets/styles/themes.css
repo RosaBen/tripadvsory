@@ -14,13 +14,13 @@
   align-items: center;
   justify-content: center;
   border-radius: 2rem;
-  box-shadow: 2px 2px 4px var(--primary-color);
+  box-shadow: var(--shadow);
 }
 
 .colored-themes {
   grid-area: ctheme;
   width: 4rem;
-  background-color: var(--secondary-color);
+  background-color: var(--bg-modal);
   display: flex;
   gap: 0.6rem;
 }
@@ -38,21 +38,18 @@
   cursor: pointer;
 }
 
-.icon-sun {
-  color: var(--secondary-color);
-}
-
 .btn-on {
   background-color: var(--bg-d-l-theme);
+  color: var(--icon);
 }
 
 .btn-off {
-  background-color: var(--secondary-color);
+  background-color: var(--bg-modal);
+  color: var(--bg-modal);
 }
 
-.moon,
-.sun {
-  color: var(--secondary-color);
+.btn-off:disabled {
+  cursor: none;
 }
 
 #red {

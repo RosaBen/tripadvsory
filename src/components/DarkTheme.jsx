@@ -10,6 +10,7 @@ export default function DarkTheme({ toggled, setToggle }) {
         onClick={() => setToggle("light")}
         type="button"
         aria-label="Activer le theme sombre"
+        disabled={toggled === "light"}
       >
         <Sun className="icon-sun" />
       </button>
@@ -18,6 +19,7 @@ export default function DarkTheme({ toggled, setToggle }) {
         onClick={() => setToggle("dark")}
         type="button"
         aria-label="Activer le theme clair"
+        disabled={toggled === "dark"}
       >
         <Moon className="icon-moon" />
       </button>
