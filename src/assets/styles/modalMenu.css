@@ -59,7 +59,10 @@
 
 .tabList button:hover,
 .linkList a:hover {
-  color: var(--tertiary-color);
+  font-weight: 700;
+  background: var(--bg-hover);
+  padding: 0.2rem;
+  border-radius: 1rem;
 }
 .linkList {
   display: flex;

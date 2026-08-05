@@ -1,7 +1,6 @@
 :root {
   --border-dark: #0f1729;
   --header-font-family: "icomoon", "Inter", sans-serif;
-  --tertiary-color: #f8fafc;
 }
 
 .green-theme-dark {
@@ -14,7 +13,7 @@
   --bg-d-l-theme: #1cce5e;
   --title: #1cce5e;
   --text-modal: #1cce5e;
-  --secondary-color: #1cce5e;
+  --bg-hover: #ffffff;
   --bg-modal: #0f1729;
   --primary-color: #0f1729;
   --bg-theme: #0f1729;
@@ -38,7 +37,7 @@
   --close-btn: #ffffff;
   --bg-d-l-theme: #841515;
   --text-modal: #841515;
-  --secondary-color: #f09d9d;
+  --bg-hover: #f09d9d;
   --bg-modal: #ffffff;
   --primary-color: #ffffff;
   --bg-theme: #f09d9d;
@@ -61,7 +60,7 @@
   --text-modal: #0e3995;
   --bg-d-l-theme: #0e3995;
   --shadow: -4px 0px 4px #0e3995;
-  --secondary-color: #0e3995;
+  --bg-hover: #9cb3f2;
   --bg-modal: #ffffff;
   --primary-color: #ffffff;
   --bg-theme: #9cb3f2;
@@ -86,7 +85,7 @@
   --primary-color: #0f1729;
   --text-modal: #0f1729;
   --menu-btn: #1cce5e;
-  --secondary-color: #1cce5e;
+  --bg-hover: #ffffff;
   --bg-modal: #1cce5e;
 
   --bg-theme: #0f1729;
@@ -111,7 +110,7 @@
   --close-btn: #841515;
   --text-modal: #ffffff;
   --menu-btn: #f09d9d;
-  --secondary-color: #f09d9d;
+  --bg-hover: #841515;
   --bg-modal: #f09d9d;
 
   --bg-theme: #f09d9d;
@@ -125,6 +124,7 @@
   );
 }
 .blue-theme {
+  --tertiary-color: #f8fafc;
   --icon: #9cb3f2;
   --bg-close: #ffffff;
   --bg-header: #ffffff;
@@ -135,7 +135,7 @@
   --primary-color: #ffffff;
   --text-modal: #ffffff;
   --menu-btn: #9cb3f2;
-  --secondary-color: #9cb3f2;
+  --bg-hover: #0e3995;
   --bg-modal: #9cb3f2;
 
   --bg-theme: #9cb3f2;
