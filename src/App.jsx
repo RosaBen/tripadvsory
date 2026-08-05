@@ -5,6 +5,7 @@ import clsx from "clsx";
 // import Components
 import ModalMenu from "./components/ModalMenu";
 import Navbar from "./components/Navbar";
+import Carousel from "./components/Carousel.jsx";
 
 // Import styles/fonts
 import "./assets/styles/fonts.css";
@@ -13,9 +14,10 @@ import "./assets/styles/index.css";
 import "./assets/styles/header.css";
 import "./assets/styles/modalMenu.css";
 import "./assets/styles/themes.css";
+import "./assets/styles/carousel.css";
 
 // import scripts
-import { tabs, links } from "./assets/scripts/data.js";
+import { tabs, links, sliderImages } from "./assets/scripts/data.js";
 
 // import Images/Icons
 import logo from "./assets/icons/logo.jpg";
@@ -24,6 +26,7 @@ import blueLogo from "./assets/icons/logo-theme-blue.png";
 import { useState } from "react";
 import { Form } from "lucide-react";
 
+// APP
 function App() {
   const [isMenuOPen, setIsMenuOPen] = useState(false);
   const [activeColoredBtn, setActiveColoredBtn] = useState("green-theme");
@@ -84,6 +87,12 @@ function App() {
           </div>
           <div className="animated-border"></div>
         </header>
+        <main>
+          <section className="carousel">
+            <h2>Partir en Voyage</h2>
+            <Carousel images={sliderImages} />
+          </section>
+        </main>
       </div>
     </>
   );

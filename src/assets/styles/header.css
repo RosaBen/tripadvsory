@@ -5,6 +5,7 @@ header {
   align-items: center;
   justify-content: space-between;
   padding-right: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 .brand {
