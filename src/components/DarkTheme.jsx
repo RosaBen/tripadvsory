@@ -1,19 +1,25 @@
 import clsx from "clsx";
 import { Sun, Moon } from "lucide-react";
-export default function DarkTheme({
-  activeColoredBtn,
-  activateDarkLightTheme,
-  setActivateDarkLightTheme,
-}) {
-  // TODO
-  // const btnComponentClass = clsx("icon", );
+export default function DarkTheme({ toggled, setToggle }) {
+  const btnClassSun = clsx("sun", toggled === "light" ? "btn-off" : "btn-on");
+  const btnClassMoon = clsx("moon", toggled === "dark" ? "btn-off" : "btn-on");
   return (
     <div className="dark-light-themes">
-      <button className="sun">
-        <Sun className="icon icon-sun" />
+      <button
+        className={btnClassSun}
+        onClick={() => setToggle("light")}
+        type="button"
+        aria-label="Activer le theme sombre"
+      >
+        <Sun className="icon-sun" />
       </button>
-      <button className="moon">
-        <Moon className="icon icon-moon" />
+      <button
+        className={btnClassMoon}
+        onClick={() => setToggle("dark")}
+        type="button"
+        aria-label="Activer le theme clair"
+      >
+        <Moon className="icon-moon" />
       </button>
     </div>
   );

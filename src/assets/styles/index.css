@@ -1,15 +1,63 @@
-:root,
-.light-theme {
+:root {
   --border-dark: #0f1729;
   --header-font-family: "icomoon", "Inter", sans-serif;
   --tertiary-color: #f8fafc;
+}
+
+.light-theme {
   --bg-d-l-theme: #ffffff;
   --bg-header: #ffffff;
 }
 
 .dark-theme {
   --bg-d-l-theme: #0f1729;
+}
+
+.green-theme-dark {
   --bg-header: #0f1729;
+  --primary-color: #0f1729;
+  --secondary-color: #1cce5e;
+  --quaternary-color: #246655;
+  --bg-theme: #0f1729;
+  --bg-gradient: linear-gradient(
+    45deg,
+    #0f1729,
+    #246655,
+    #1cce5e,
+    #246655,
+    #0f1729
+  );
+}
+
+.red-theme-dark {
+  --bg-header: #841515;
+  --primary-color: #ffffff;
+  --secondary-color: #f09d9d;
+  --quaternary-color: #841515;
+  --bg-theme: #f09d9d;
+  --bg-gradient: linear-gradient(
+    45deg,
+    #0f1729,
+    #841515,
+    #f09d9d,
+    #841515,
+    #0f1729
+  );
+}
+.blue-theme-dark {
+  --bg-header: #0e3995;
+  --primary-color: #ffffff;
+  --secondary-color: #9cb3f2;
+  --quaternary-color: #0e3995;
+  --bg-theme: #9cb3f2;
+  --bg-gradient: linear-gradient(
+    45deg,
+    #0f1729,
+    #0e3995,
+    #9cb3f2,
+    #0e3995,
+    #0f1729
+  );
 }
 
 .green-theme {

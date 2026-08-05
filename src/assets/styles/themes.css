@@ -38,16 +38,21 @@
   cursor: pointer;
 }
 
-.sun {
+.icon-sun {
+  color: var(--secondary-color);
+}
+
+.btn-on {
+  background-color: var(--bg-d-l-theme);
+}
+
+.btn-off {
   background-color: var(--secondary-color);
 }
 
-.icon-sun {
-  color: var(--bg-theme);
-}
-
-.moon {
-  background-color: var(--bg-d-l-theme);
+.moon,
+.sun {
+  color: var(--secondary-color);
 }
 
 #red {

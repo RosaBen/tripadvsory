@@ -10,8 +10,8 @@ export default function ModalMenu({
   setIsMenuOPen,
   activeColoredBtn,
   setActiveColoredBtn,
-  activateDarkLightTheme,
-  setActivateDarkLightTheme,
+  toggled,
+  setToggle,
 }) {
   return (
     <div className="modal-menu">
@@ -21,8 +21,8 @@ export default function ModalMenu({
       <div className="themes-btn">
         <DarkTheme
           activeColoredBtn={activeColoredBtn}
-          activateDarkLightTheme={activateDarkLightTheme}
-          setActivateDarkLightTheme={setActivateDarkLightTheme}
+          toggled={toggled}
+          setToggle={setToggle}
         />
         <ColorTheme
           activeColoredBtn={activeColoredBtn}
