@@ -39,12 +39,27 @@ function App() {
       ? `dark-theme ${activeColoredBtn}-dark`
       : `light-theme ${activeColoredBtn}`,
   );
+
+  let imgSrc;
+  switch (activeColoredBtn) {
+    case "red-theme":
+      imgSrc = redLogo;
+      break;
+
+    case "blue-theme":
+      imgSrc = blueLogo;
+      break;
+
+    default:
+      imgSrc = logo;
+  }
+
   return (
     <>
       <div className={containerClass}>
         <header>
           <div className="brand">
-            <img src={logo} alt="tripadvsory logo" />
+            <img src={imgSrc} alt="tripadvsory logo" />
             <h1>tripadvsory</h1>
           </div>
           <div className="navbar-menu">
