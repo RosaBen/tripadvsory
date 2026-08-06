@@ -16,7 +16,7 @@ header {
   height: 50px;
 }
 
-.brand img {
+.brand > img {
   width: 2rem;
   border-radius: 50%;
   border: 4px solid var(--border-dark);

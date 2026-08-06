@@ -1,0 +1,73 @@
+.cards-container {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--cards-bg);
+  padding-top: 1rem;
+}
+
+.cards-container h2 {
+  font-size: 1.2rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  justify-content: center;
+  padding: 0 1rem;
+  margin: 0 0.5rem 2.5rem;
+  box-shadow: var(--card-shadow);
+  padding-top: 1rem;
+  border-radius: 1rem;
+  color: var(--card-text);
+}
+.card > img {
+  object-fit: contain;
+  width: 100%;
+  border-radius: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.card h3,
+.card p {
+  margin-bottom: 0.5rem;
+}
+
+.card h3 {
+  font-size: 1rem;
+}
+
+.card p {
+  line-height: 1.4;
+  font-size: 0.9rem;
+}
+
+.card-btns {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card-btns button {
+  background-color: var(--card-btn);
+  color: white;
+  padding: 0.5rem;
+}
+
+.card-btns button:hover {
+  opacity: 0.7;
+}
+
+.card-icon {
+  width: 0.9rem;
+  height: 0.9rem;
+}
