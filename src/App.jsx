@@ -6,6 +6,7 @@ import clsx from "clsx";
 import ModalMenu from "./components/ModalMenu";
 import Navbar from "./components/Navbar";
 import Carousel from "./components/Carousel.jsx";
+import Card from "./components/Card.jsx";
 
 // Import styles/fonts
 import "./assets/styles/fonts.css";
@@ -14,7 +15,7 @@ import "./assets/styles/index.css";
 import "./assets/styles/header.css";
 import "./assets/styles/modalMenu.css";
 import "./assets/styles/themes.css";
-import "./assets/styles/carousel.css";
+import "./assets/styles/cards.css";
 
 // import scripts
 import { tabs, links, sliderImages } from "./assets/scripts/data.js";
@@ -91,6 +92,10 @@ function App() {
           <section className="carousel">
             <h2>Partir en Voyage</h2>
             <Carousel images={sliderImages} />
+          </section>
+          <section className="cards-container">
+            <h2>Destinations</h2>
+            <Card cards={sliderImages} />
           </section>
         </main>
       </div>
