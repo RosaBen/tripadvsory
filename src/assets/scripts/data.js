@@ -57,9 +57,61 @@ export const sliderImages = [
     description: "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout."
   },
   {
-    title: "Partir à l'aventure'",
+    title: "Partir à l'aventure",
     id: "canyon",
     img: canyon,
     description: "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout."
   }
+];
+
+export const comments = [
+  {
+    title: "Térébenthine",
+    rating: 3,
+    comment: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse provident velit perspiciatis nemo rem assumenda dolores quam maiores corporis?"
+
+  },
+  {
+    title: "Périclès",
+    rating: 2,
+    comment: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse provident velit perspiciatis nemo rem assumenda dolores quam maiores corporis?"
+
+  },
+  {
+    title: "Zoël",
+    rating: 1,
+    comment: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse provident velit perspiciatis nemo rem assumenda dolores quam maiores corporis?"
+
+  },
+  {
+    title: "Walbert",
+    rating: 3,
+    comment: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse provident velit perspiciatis nemo rem assumenda dolores quam maiores corporis?"
+
+  },
+  {
+    title: "Glannon",
+    rating: 3,
+    comment: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae esse provident velit perspiciatis nemo rem assumenda dolores quam maiores corporis?"
+
+  },
+  {
+    title: "Pétunia",
+    rating: 1,
+    comment: "Lorem ipsum dolor sit."
+
+  },
+  {
+    title: "Lotus",
+    rating: 2,
+    comment: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum et sit fuga laboriosam accusantium consequuntur est reprehenderit a sunt vero voluptates tempora cum delectus unde eveniet possimus veniam dignissimos, officiis autem dicta corrupti. Quasi fugit nobis sint voluptatum praesentium nihil, aliquid voluptatibus veritatis, illum qui aut obcaecati beatae earum quibusdam."
+
+  },
+  {
+    title: "Caméo",
+    rating: 3,
+    comment: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Enim dolorem dolores veniam!"
+
+  }
+
 ];

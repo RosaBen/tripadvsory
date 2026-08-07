@@ -7,6 +7,7 @@ import ModalMenu from "./components/ModalMenu";
 import Navbar from "./components/Navbar";
 import Carousel from "./components/Carousel.jsx";
 import Card from "./components/Card.jsx";
+import Comments from "./components/Comments.jsx";
 
 // Import styles/fonts
 import "./assets/styles/fonts.css";
@@ -16,9 +17,10 @@ import "./assets/styles/header.css";
 import "./assets/styles/modalMenu.css";
 import "./assets/styles/themes.css";
 import "./assets/styles/cards.css";
+import "./assets/styles/comments.css";
 
 // import scripts
-import { tabs, links, sliderImages } from "./assets/scripts/data.js";
+import { tabs, links, sliderImages, comments } from "./assets/scripts/data.js";
 
 // import Images/Icons
 import logo from "./assets/icons/logo.jpg";
@@ -96,6 +98,21 @@ function App() {
           <section className="cards-container">
             <h2>Destinations</h2>
             <Card cards={sliderImages} />
+          </section>
+          <section className="comments-container">
+            <h2>Derniers Commentaires</h2>
+            <div className="stars-filter">
+              <label>
+                <input type="checkbox" name="stars" id="three-star" />3 étoiles
+              </label>
+              <label>
+                <input type="checkbox" name="stars" id="two-star" />2 étoiles
+              </label>
+              <label>
+                <input type="checkbox" name="stars" id="one-star" />1 étoiles
+              </label>
+            </div>
+            <Comments comments={comments} />
           </section>
         </main>
       </div>
