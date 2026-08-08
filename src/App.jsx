@@ -20,7 +20,13 @@ import "./assets/styles/cards.css";
 import "./assets/styles/comments.css";
 
 // import scripts
-import { tabs, links, sliderImages, comments } from "./assets/scripts/data.js";
+import {
+  tabs,
+  links,
+  sliderImages,
+  comments,
+  forbiddenDomains,
+} from "./assets/scripts/data.js";
 
 // import Images/Icons
 import logo from "./assets/icons/logo.jpg";
@@ -34,6 +40,9 @@ function App() {
   const [activeColoredBtn, setActiveColoredBtn] = useState("green-theme");
   const [isToggled, setIsToggled] = useState("light");
   const [selectedRating, setSelectedRating] = useState([]);
+  const [email, setEmail] = useState("");
+  const [error, setError] = useState("");
+  const [success, setSuccess] = useState("");
 
   const hideMenuBtnClass = clsx(
     isMenuOPen ? "hide-menu-btn" : "menu-btn show-menu-btn",
@@ -74,6 +83,27 @@ function App() {
     selectedRating.length === 0
       ? comments
       : comments.filter((com) => selectedRating.includes(com.rating));
+
+  const validateEmail = (e) => {
+    const value = e.target.value;
+    setEmail(value);
+    const regex = /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i;
+    const forbiddens = forbiddenDomains.some((dom) =>
+      value.toLowerCase().endsWith(dom.toLowerCase()),
+    );
+    if (!regex.test(value) || forbiddens) {
+      setError("Entrez un email valide");
+    } else {
+      setError("");
+    }
+  };
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    if (error) return;
+    setSuccess("Merci de vous être abonné");
+    setEmail("");
+  }
 
   return (
     <>
@@ -156,6 +186,22 @@ function App() {
             </div>
             <Comments comments={filteredComments} />
           </section>
+          <form className="newsletter" onSubmit={handleSubmit}>
+            <label>
+              Inscription à la newsletter
+              <input
+                type="email"
+                name="email"
+                id="email"
+                value={email}
+                placeholder="user@user.mail"
+                onChange={validateEmail}
+              />
+            </label>
+            {error && <p style={{ color: "red" }}>{error}</p>}
+            {success && <p style={{ color: "green" }}>{success}</p>}
+            <button type="submit">Valider</button>
+          </form>
         </main>
       </div>
     </>
