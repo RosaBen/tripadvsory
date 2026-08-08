@@ -63,7 +63,7 @@
   visibility: visible;
 }
 
-.messages {
+.messages p {
   position: fixed;
   z-index: 1500;
   top: 10rem;

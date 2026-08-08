@@ -46,6 +46,9 @@ function App() {
   const [success, setSuccess] = useState("");
   const ref = useRef(null);
   const [isVisible, setIsVisible] = useState(false);
+  const [newsletterLocked, setNewsletterLocked] = useState(() => {
+    return localStorage.getItem("newsletterLocked") === "true";
+  });
 
   const newsMessage = document.querySelector(".messages");
   const hideMenuBtnClass = clsx(
@@ -112,12 +115,20 @@ function App() {
     newsMessage.style.display = "block";
     setSuccess("Merci de vous être abonné");
     setEmail("");
+    setIsVisible(false);
+    setNewsletterLocked(true);
+    localStorage.setItem("newsletterLocked", "true");
     setTimeout(() => {
       newsMessage.style.display = "none";
-    }, 3000);
+    }, 2000);
   }
 
   useEffect(() => {
+    if (newsletterLocked) {
+      setIsVisible(false);
+      return;
+    }
+
     const onscroll = () => {
       setIsVisible(window.scrollY >= 300);
     };
@@ -128,7 +139,7 @@ function App() {
     return () => {
       window.removeEventListener("scroll", onscroll);
     };
-  }, []);
+  }, [newsletterLocked]);
 
   return (
     <>
@@ -230,7 +241,11 @@ function App() {
                 </button>
                 <button
                   className="close-news-btn"
-                  onClick={() => setIsVisible(false)}
+                  onClick={() => {
+                    setIsVisible(false);
+                    setNewsletterLocked(true);
+                    localStorage.setItem("newsletterLocked", "true");
+                  }}
                 >
                   X
                 </button>
