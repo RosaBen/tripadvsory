@@ -47,6 +47,7 @@ function App() {
   const ref = useRef(null);
   const [isVisible, setIsVisible] = useState(false);
 
+  const newsMessage = document.querySelector(".messages");
   const hideMenuBtnClass = clsx(
     isMenuOPen ? "hide-menu-btn" : "menu-btn show-menu-btn",
   );
@@ -57,6 +58,8 @@ function App() {
       ? `dark-theme ${activeColoredBtn}-dark`
       : `light-theme ${activeColoredBtn}`,
   );
+
+  const formClass = clsx("newsletter", isVisible && "newsletter--visible");
 
   const filteredComments =
     selectedRating.length === 0
@@ -95,8 +98,10 @@ function App() {
       value.toLowerCase().endsWith(dom.toLowerCase()),
     );
     if (!regex.test(value) || forbiddens) {
+      newsMessage.style.display = "block";
       setError("Entrez un email valide");
     } else {
+      newsMessage.style.display = "none";
       setError("");
     }
   }
@@ -104,30 +109,24 @@ function App() {
   function handleSubmit(e) {
     e.preventDefault();
     if (error) return;
+    newsMessage.style.display = "block";
     setSuccess("Merci de vous être abonné");
     setEmail("");
+    setTimeout(() => {
+      newsMessage.style.display = "none";
+    }, 3000);
   }
 
   useEffect(() => {
-    const element = ref.current;
-    if (!element) return;
+    const onscroll = () => {
+      setIsVisible(window.scrollY >= 300);
+    };
 
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true);
-          observer.unobserve(element);
-        }
-      },
-      {
-        threshold: 0.1,
-        rootMargin: "-300px 0px 0px 0px",
-      },
-    );
+    onscroll();
+    window.addEventListener("scroll", onscroll);
 
-    observer.observe(element);
     return () => {
-      if (element) observer.unobserve(element);
+      window.removeEventListener("scroll", onscroll);
     };
   }, []);
 
@@ -212,37 +211,44 @@ function App() {
             </div>
             <Comments comments={filteredComments} />
           </section>
-          <form className="newsletter" onSubmit={handleSubmit} ref={ref}>
-            <label>
-              Inscription à la newsletter
-              <input
-                type="email"
-                name="email"
-                id="email"
-                value={email}
-                placeholder="user@user.mail"
-                onChange={validateEmail}
-              />
-            </label>
-            <div className="form-btns">
-              <button type="submit" className="submit-btn">
-                Valider
-              </button>
-              <button className="close-news-btn">X</button>
+          <aside className="newsletter-container">
+            <form className={formClass} onSubmit={handleSubmit} ref={ref}>
+              <label>
+                Inscription à la newsletter
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  value={email}
+                  placeholder="user@user.mail"
+                  onChange={validateEmail}
+                />
+              </label>
+              <div className="form-btns">
+                <button type="submit" className="submit-btn">
+                  Valider
+                </button>
+                <button
+                  className="close-news-btn"
+                  onClick={() => setIsVisible(false)}
+                >
+                  X
+                </button>
+              </div>
+            </form>
+            <div className="messages">
+              {error && (
+                <p style={{ color: "red" }} className="msg">
+                  {error}
+                </p>
+              )}
+              {success && (
+                <p style={{ color: "green" }} className="msg">
+                  {success}
+                </p>
+              )}
             </div>
-          </form>
-          <div className="messages">
-            {error && (
-              <p style={{ color: "red" }} className="msg">
-                {error}
-              </p>
-            )}
-            {success && (
-              <p style={{ color: "green" }} className="msg">
-                {success}
-              </p>
-            )}
-          </div>
+          </aside>
         </main>
       </div>
     </>
