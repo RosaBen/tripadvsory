@@ -6,7 +6,7 @@ export default function Comments({ comments }) {
     let spanStar = [];
     for (let i = 0; i < ratingCom; i++) {
       let keyIndex = `star${i}`;
-      spanStar.push(<Star className="icon-rating" />);
+      spanStar.push(<Star className="icon-rating" key={keyIndex} />);
     }
     return (
       <div className="comment" key={index}>
@@ -19,3 +19,5 @@ export default function Comments({ comments }) {
 
   return <div className="comments">{allComments}</div>;
 }
+
+// (isChecked, setIsChecked);
