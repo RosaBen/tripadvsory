@@ -5,9 +5,8 @@
   background-color: var(--bg-modal);
   width: 330px;
   height: 160px;
-  top: 0;
-  left: 50%;
-  transform: translate(-50%, 37%);
+  top: 2rem;
+  right: 0;
   grid-template-areas: "tabs links close" "tabs themes themes";
   border-radius: 1rem;
 }

@@ -1,5 +1,5 @@
 // Packages
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import clsx from "clsx";
 
 // import Components
@@ -18,6 +18,7 @@ import "./assets/styles/modalMenu.css";
 import "./assets/styles/themes.css";
 import "./assets/styles/cards.css";
 import "./assets/styles/comments.css";
+import "./assets/styles/newsletter.css";
 
 // import scripts
 import {
@@ -43,6 +44,8 @@ function App() {
   const [email, setEmail] = useState("");
   const [error, setError] = useState("");
   const [success, setSuccess] = useState("");
+  const ref = useRef(null);
+  const [isVisible, setIsVisible] = useState(false);
 
   const hideMenuBtnClass = clsx(
     isMenuOPen ? "hide-menu-btn" : "menu-btn show-menu-btn",
@@ -54,6 +57,11 @@ function App() {
       ? `dark-theme ${activeColoredBtn}-dark`
       : `light-theme ${activeColoredBtn}`,
   );
+
+  const filteredComments =
+    selectedRating.length === 0
+      ? comments
+      : comments.filter((com) => selectedRating.includes(com.rating));
 
   let imgSrc;
   switch (activeColoredBtn) {
@@ -69,7 +77,7 @@ function App() {
       imgSrc = logo;
   }
 
-  const handleChange = (e) => {
+  function handleChange(e) {
     const rating = Number(e.target.value);
 
     setSelectedRating((prev) =>
@@ -77,14 +85,9 @@ function App() {
         ? [...prev, rating]
         : prev.filter((rate) => rate !== rating),
     );
-  };
+  }
 
-  const filteredComments =
-    selectedRating.length === 0
-      ? comments
-      : comments.filter((com) => selectedRating.includes(com.rating));
-
-  const validateEmail = (e) => {
+  function validateEmail(e) {
     const value = e.target.value;
     setEmail(value);
     const regex = /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i;
@@ -96,7 +99,7 @@ function App() {
     } else {
       setError("");
     }
-  };
+  }
 
   function handleSubmit(e) {
     e.preventDefault();
@@ -104,6 +107,29 @@ function App() {
     setSuccess("Merci de vous être abonné");
     setEmail("");
   }
+
+  useEffect(() => {
+    const element = ref.current;
+    if (!element) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.unobserve(element);
+        }
+      },
+      {
+        threshold: 0.1,
+        rootMargin: "-300px 0px 0px 0px",
+      },
+    );
+
+    observer.observe(element);
+    return () => {
+      if (element) observer.unobserve(element);
+    };
+  }, []);
 
   return (
     <>
@@ -186,7 +212,7 @@ function App() {
             </div>
             <Comments comments={filteredComments} />
           </section>
-          <form className="newsletter" onSubmit={handleSubmit}>
+          <form className="newsletter" onSubmit={handleSubmit} ref={ref}>
             <label>
               Inscription à la newsletter
               <input
@@ -198,10 +224,25 @@ function App() {
                 onChange={validateEmail}
               />
             </label>
-            {error && <p style={{ color: "red" }}>{error}</p>}
-            {success && <p style={{ color: "green" }}>{success}</p>}
-            <button type="submit">Valider</button>
+            <div className="form-btns">
+              <button type="submit" className="submit-btn">
+                Valider
+              </button>
+              <button className="close-news-btn">X</button>
+            </div>
           </form>
+          <div className="messages">
+            {error && (
+              <p style={{ color: "red" }} className="msg">
+                {error}
+              </p>
+            )}
+            {success && (
+              <p style={{ color: "green" }} className="msg">
+                {success}
+              </p>
+            )}
+          </div>
         </main>
       </div>
     </>

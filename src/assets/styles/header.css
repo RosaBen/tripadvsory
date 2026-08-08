@@ -69,3 +69,8 @@ header {
 .show-menu-btn {
   display: block;
 }
+
+.navbar-menu {
+  position: relative;
+  z-index: 1000;
+}

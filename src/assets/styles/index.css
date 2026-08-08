@@ -7,12 +7,14 @@
   --cards-bg: #dedfdf;
   --card-shadow: 2px 2px 5px #2f2e2e;
   --card-text: #2f2e2e;
+  --newsletter: #ffffff;
 }
 
 .dark-theme {
   --cards-bg: #2f2e2e;
   --card-shadow: 2px 2px 10px #dedfdf;
   --card-text: #dedfdf;
+  --newsletter: #2f2e2e;
 }
 
 /* Themes */
@@ -33,6 +35,8 @@
   --primary-color: #0f1729;
   --bg-theme: #0f1729;
   --card-btn: #1cce5e;
+  --news-text: #0f1729;
+  --news-bg: #1cce5e;
   --bg-gradient: linear-gradient(
     45deg,
     #0f1729,
@@ -60,6 +64,8 @@
   --primary-color: #ffffff;
   --bg-theme: #f09d9d;
   --card-btn: #841515;
+  --news-text: #ffffff;
+  --news-bg: #f09d9d;
   --bg-gradient: linear-gradient(
     45deg,
     #0f1729,
@@ -86,6 +92,8 @@
   --primary-color: #ffffff;
   --bg-theme: #9cb3f2;
   --card-btn: #0e3995;
+  --news-text: #ffffff;
+  --news-bg: #9cb3f2;
   --bg-gradient: linear-gradient(
     45deg,
     #0f1729,
@@ -113,6 +121,8 @@
   --bg-modal: #1cce5e;
   --bg-theme: #0f1729;
   --card-btn: #246655;
+  --news-bg: #246655;
+  --news-text: #ffffff;
   --bg-gradient: linear-gradient(
     45deg,
     #0f1729,
@@ -140,6 +150,8 @@
   --bg-modal: #f09d9d;
   --bg-theme: #f09d9d;
   --card-btn: #841515;
+  --news-text: #ffffff;
+  --news-bg: #841515;
   --bg-gradient: linear-gradient(
     45deg,
     #0f1729,
@@ -167,6 +179,8 @@
   --bg-modal: #9cb3f2;
   --card-btn: #0e3995;
   --bg-theme: #9cb3f2;
+  --news-text: #ffffff;
+  --news-bg: #0e3995;
   --bg-gradient: linear-gradient(
     45deg,
     #0f1729,
@@ -181,6 +195,8 @@
 main {
   background-color: var(--main-section);
   padding-top: 1rem;
+  position: relative;
+  height: 400px;
 }
 
 main h2 {
