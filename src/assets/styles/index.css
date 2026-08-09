@@ -1,0 +1,221 @@
+:root {
+  --border-dark: #0f1729;
+  --header-font-family: "icomoon", "Inter", sans-serif;
+}
+
+.light-theme {
+  --cards-bg: #dedfdf;
+  --card-shadow: 2px 2px 5px #2f2e2e;
+  --card-text: #2f2e2e;
+  --newsletter: #ffffff;
+  --desktop-list-txt: #2f2e2e;
+  --desktop-list-bg: 
+;
+}
+
+.dark-theme {
+  --cards-bg: #2f2e2e;
+  --card-shadow: 2px 2px 10px #dedfdf;
+  --card-text: #dedfdf;
+  --newsletter: #2f2e2e;
+  --desktop-list-txt: #ffffff;
+}
+
+/* Themes */
+.green-theme-dark {
+  --rating: #1cce5e;
+  --main-section: #0f1729;
+  --menu-btn: #1cce5e;
+  --icon: #0f1729;
+  --bg-close: #1cce5e;
+  --bg-header: #0f1729;
+  --close-btn: #ffffff;
+  --shadow: -4px 0px 4px #1cce5e;
+  --bg-d-l-theme: #1cce5e;
+  --title: #1cce5e;
+  --text-modal: #1cce5e;
+  --bg-hover: #ffffff;
+  --bg-modal: #0f1729;
+  --primary-color: #0f1729;
+  --bg-theme: #0f1729;
+  --card-btn: #1cce5e;
+  --news-text: #0f1729;
+  --news-bg: #1cce5e;
+  --bg-gradient: linear-gradient(
+    45deg,
+    #0f1729,
+    #246655,
+    #1cce5e,
+    #246655,
+    #0f1729
+  );
+}
+
+.red-theme-dark {
+  --rating: #f09d9d;
+  --main-section: #841515;
+  --menu-btn: #f09d9d;
+  --icon: #ffffff;
+  --shadow: -4px 0px 4px #841515;
+  --bg-close: #841515;
+  --title: #ffffff;
+  --bg-header: #841515;
+  --close-btn: #ffffff;
+  --bg-d-l-theme: #841515;
+  --text-modal: #841515;
+  --bg-hover: #f09d9d;
+  --bg-modal: #ffffff;
+  --primary-color: #ffffff;
+  --bg-theme: #f09d9d;
+  --card-btn: #841515;
+  --news-text: #ffffff;
+  --news-bg: #f09d9d;
+  --bg-gradient: linear-gradient(
+    45deg,
+    #0f1729,
+    #841515,
+    #f09d9d,
+    #841515,
+    #0f1729
+  );
+}
+.blue-theme-dark {
+  --rating: #9cb3f2;
+  --main-section: #0e3995;
+  --menu-btn: #9cb3f2;
+  --icon: #ffffff;
+  --bg-close: #0e3995;
+  --title: #ffffff;
+  --close-btn: #ffffff;
+  --bg-header: #0e3995;
+  --text-modal: #0e3995;
+  --bg-d-l-theme: #0e3995;
+  --shadow: -4px 0px 4px #0e3995;
+  --bg-hover: #9cb3f2;
+  --bg-modal: #ffffff;
+  --primary-color: #ffffff;
+  --bg-theme: #9cb3f2;
+  --card-btn: #0e3995;
+  --news-text: #ffffff;
+  --news-bg: #9cb3f2;
+  --bg-gradient: linear-gradient(
+    45deg,
+    #0f1729,
+    #0e3995,
+    #9cb3f2,
+    #0e3995,
+    #0f1729
+  );
+}
+
+.green-theme {
+  --rating: #246655;
+  --main-section: #ffffff;
+  --icon: #1cce5e;
+  --bg-close: #ffffff;
+  --bg-header: #ffffff;
+  --bg-d-l-theme: #ffffff;
+  --shadow: 4px 0 4px #ffffff;
+  --title: #246655;
+  --close-btn: #246655;
+  --primary-color: #0f1729;
+  --text-modal: #0f1729;
+  --menu-btn: #1cce5e;
+  --bg-hover: #ffffff;
+  --bg-modal: #1cce5e;
+  --bg-theme: #0f1729;
+  --card-btn: #246655;
+  --news-bg: #246655;
+  --news-text: #ffffff;
+  --bg-gradient: linear-gradient(
+    45deg,
+    #0f1729,
+    #246655,
+    #1cce5e,
+    #246655,
+    #0f1729
+  );
+}
+
+.red-theme {
+  --rating: #841515;
+  --main-section: #ffffff;
+  --icon: #f09d9d;
+  --bg-close: #ffffff;
+  --bg-header: #ffffff;
+  --bg-d-l-theme: #ffffff;
+  --shadow: 4px 0 4px #ffffff;
+  --title: #841515;
+  --primary-color: #ffffff;
+  --close-btn: #841515;
+  --text-modal: #ffffff;
+  --menu-btn: #f09d9d;
+  --bg-hover: #841515;
+  --bg-modal: #f09d9d;
+  --bg-theme: #f09d9d;
+  --card-btn: #841515;
+  --news-text: #ffffff;
+  --news-bg: #841515;
+  --bg-gradient: linear-gradient(
+    45deg,
+    #0f1729,
+    #841515,
+    #f09d9d,
+    #841515,
+    #0f1729
+  );
+}
+.blue-theme {
+  --rating: #0e3995;
+  --main-section: #ffffff;
+  --tertiary-color: #f8fafc;
+  --icon: #9cb3f2;
+  --bg-close: #ffffff;
+  --bg-header: #ffffff;
+  --bg-d-l-theme: #ffffff;
+  --shadow: 4px 0 4px #ffffff;
+  --title: #0e3995;
+  --close-btn: #0e3995;
+  --primary-color: #ffffff;
+  --text-modal: #ffffff;
+  --menu-btn: #9cb3f2;
+  --bg-hover: #0e3995;
+  --bg-modal: #9cb3f2;
+  --card-btn: #0e3995;
+  --bg-theme: #9cb3f2;
+  --news-text: #ffffff;
+  --news-bg: #0e3995;
+  --bg-gradient: linear-gradient(
+    45deg,
+    #0f1729,
+    #0e3995,
+    #9cb3f2,
+    #0e3995,
+    #0f1729
+  );
+}
+
+/* Main Layout */
+main {
+  background-color: var(--main-section);
+  padding-top: 1rem;
+
+  min-height: 400px;
+}
+
+main h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: var(--title);
+}
+
+/* carousel */
+
+.carousel h2 {
+  font-size: 1.5rem;
+}
+
+.slide {
+  width: var(--max-width-mobile);
+  display: none;
+}

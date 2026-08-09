@@ -1,0 +1,78 @@
+.modal-menu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  position: absolute;
+  background-color: var(--bg-modal);
+  width: 330px;
+  height: 160px;
+  top: 2rem;
+  right: 0;
+  grid-template-areas: "tabs links close" "tabs themes themes";
+  border-radius: 1rem;
+}
+
+.close-btn,
+.tabList button,
+.linkList a {
+  display: flex;
+  align-items: center;
+}
+
+.close-btn {
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: var(--bg-close);
+  font-weight: 700;
+  border-radius: 50%;
+  padding: 0.5rem;
+  justify-content: center;
+  grid-area: close;
+  justify-self: end;
+  margin-top: 0.5rem;
+  margin-right: 0.5rem;
+  color: var(--close-btn);
+}
+
+/* lists */
+
+.tabList {
+  padding-top: 1rem;
+  padding-left: 0.5rem;
+  padding-right: 0.2rem;
+  grid-area: tabs;
+}
+
+.header-mobile .tabList button {
+  background: var(--bg-modal);
+  color: var(--text-modal);
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  grid-area: tablist;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.icon {
+  width: 1rem;
+}
+
+.header-mobile .tabList button:hover,
+.header-mobile .linkList a:hover {
+  font-weight: 700;
+  background: var(--bg-hover);
+  padding: 0.2rem;
+  border-radius: 1rem;
+}
+.header-mobile .linkList {
+  display: flex;
+  flex-direction: column;
+  grid-area: links;
+  justify-content: start;
+  padding-top: 1rem;
+  padding-left: 1rem;
+}
+.header-mobile .linkList a {
+  font-size: 0.8rem;
+  color: var(--text-modal);
+  gap: 0.5rem;
+}

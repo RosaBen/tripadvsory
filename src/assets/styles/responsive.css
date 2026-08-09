@@ -1,0 +1,102 @@
+@media screen and (min-width: 901px) {
+  .container {
+    max-width: var(--max-width-tablet);
+  }
+  .slide {
+    width: var(--max-width-tablet);
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 1001px) {
+  .container {
+    max-width: var(--max-width-desktop);
+  }
+
+  header {
+    height: 120px;
+  }
+
+  .animated-border {
+    height: 130px;
+  }
+  .slide {
+    width: var(--max-width-desktop);
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .header-mobile {
+    display: none;
+  }
+
+  .header-desktop {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "top" "bottom";
+    width: var(--max-width-desktop);
+  }
+
+  .top-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid grey;
+    grid-area: top;
+    padding-bottom: 0.5rem;
+  }
+
+  .top-container .linkList {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .header-desktop .linkList a,
+  .header-desktop .tabList button {
+    color: var(--desktop-list-txt);
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+
+  .header-desktop .linkList a,
+  .header-desktop .tabList button {
+    display: flex;
+    align-items: center;
+    gap: 0.2rem;
+  }
+
+  .left-container {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .left-container .dark-light-themes {
+    display: flex;
+    align-items: center;
+  }
+
+  .left-container .colored-themes {
+    display: flex;
+    gap: 0.6rem;
+  }
+
+  .header-desktop .tabList {
+    grid-area: bottom;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .header-desktop .tabList button {
+    background-color: transparent;
+  }
+}
