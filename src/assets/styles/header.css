@@ -42,7 +42,7 @@ header {
   position: absolute;
   height: 60px;
   background: var(--bg-gradient);
-  background-size: 400px 400px;
+  background-size: 300% 100%;
   width: 100%;
   top: 0;
   z-index: -1;

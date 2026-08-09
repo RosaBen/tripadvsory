@@ -42,7 +42,7 @@
   grid-area: tabs;
 }
 
-.tabList button {
+.header-mobile .tabList button {
   background: var(--bg-modal);
   color: var(--text-modal);
   gap: 0.5rem;
@@ -56,14 +56,14 @@
   width: 1rem;
 }
 
-.tabList button:hover,
-.linkList a:hover {
+.header-mobile .tabList button:hover,
+.header-mobile .linkList a:hover {
   font-weight: 700;
   background: var(--bg-hover);
   padding: 0.2rem;
   border-radius: 1rem;
 }
-.linkList {
+.header-mobile .linkList {
   display: flex;
   flex-direction: column;
   grid-area: links;
@@ -71,7 +71,7 @@
   padding-top: 1rem;
   padding-left: 1rem;
 }
-.linkList a {
+.header-mobile .linkList a {
   font-size: 0.8rem;
   color: var(--text-modal);
   gap: 0.5rem;
