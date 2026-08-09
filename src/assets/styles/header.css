@@ -1,11 +1,19 @@
 header {
   background-color: var(--bg-header);
   position: relative;
+  padding-right: 1rem;
+  margin-bottom: 0.5rem;
+  height: 50px;
+}
+
+.header-desktop {
+  display: none;
+}
+
+.header-mobile {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding-right: 1rem;
-  margin-bottom: 0.5rem;
 }
 
 .brand {
@@ -13,7 +21,6 @@ header {
   align-items: center;
   gap: 0.5rem;
   padding: 0.5rem;
-  height: 50px;
 }
 
 .brand > img {
@@ -35,7 +42,7 @@ header {
   position: absolute;
   height: 60px;
   background: var(--bg-gradient);
-  background-size: 400px 400px;
+  background-size: 300% 100%;
   width: 100%;
   top: 0;
   z-index: -1;
