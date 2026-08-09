@@ -4,10 +4,11 @@ import clsx from "clsx";
 
 // import Components
 import ModalMenu from "./components/ModalMenu";
-import Navbar from "./components/Navbar";
+import MenuDesktop from "./components/MenuDesktop.jsx";
 import Carousel from "./components/Carousel.jsx";
 import Card from "./components/Card.jsx";
 import Comments from "./components/Comments.jsx";
+import TabList from "./components/TabList.jsx";
 
 // Import styles/fonts
 import "./assets/styles/fonts.css";
@@ -19,6 +20,7 @@ import "./assets/styles/themes.css";
 import "./assets/styles/cards.css";
 import "./assets/styles/comments.css";
 import "./assets/styles/newsletter.css";
+import "./assets/styles/responsive.css";
 
 // import scripts
 import {
@@ -145,29 +147,42 @@ function App() {
     <>
       <div className={containerClass}>
         <header>
-          <div className="brand">
-            <img src={imgSrc} alt="tripadvsory logo" />
-            <h1>tripadvsory</h1>
+          <div className="header-mobile">
+            <div className="brand">
+              <img src={imgSrc} alt="tripadvsory logo" />
+              <h1>tripadvsory</h1>
+            </div>
+            <div className="navbar-menu">
+              <button
+                className={hideMenuBtnClass}
+                onClick={() => setIsMenuOPen(!isMenuOPen)}
+              >
+                <Menu />
+              </button>
+              {isMenuOPen && (
+                <ModalMenu
+                  tabs={tabs}
+                  links={links}
+                  isMenuOPen={isMenuOPen}
+                  setIsMenuOPen={setIsMenuOPen}
+                  activeColoredBtn={activeColoredBtn}
+                  setActiveColoredBtn={setActiveColoredBtn}
+                  toggled={isToggled}
+                  setToggle={setIsToggled}
+                />
+              )}
+            </div>
           </div>
-          <div className="navbar-menu">
-            <button
-              className={hideMenuBtnClass}
-              onClick={() => setIsMenuOPen(!isMenuOPen)}
-            >
-              <Menu />
-            </button>
-            {isMenuOPen && (
-              <ModalMenu
-                tabs={tabs}
-                links={links}
-                isMenuOPen={isMenuOPen}
-                setIsMenuOPen={setIsMenuOPen}
-                activeColoredBtn={activeColoredBtn}
-                setActiveColoredBtn={setActiveColoredBtn}
-                toggled={isToggled}
-                setToggle={setIsToggled}
-              />
-            )}
+          <div className="header-desktop">
+            <MenuDesktop
+              links={links}
+              toggled={isToggled}
+              setToggle={setIsToggled}
+              activeColoredBtn={activeColoredBtn}
+              setActiveColoredBtn={setActiveColoredBtn}
+              tabs={tabs}
+              logoImg={imgSrc}
+            />
           </div>
           <div className="animated-border"></div>
         </header>

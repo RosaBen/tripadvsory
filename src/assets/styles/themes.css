@@ -1,4 +1,4 @@
-.themes-btn {
+.header-mobile .themes-btn {
   grid-area: themes;
   display: flex;
   align-items: center;
@@ -6,7 +6,7 @@
   gap: 1rem;
 }
 
-.dark-light-themes {
+.header-mobile .dark-light-themes {
   margin-left: 1rem;
   width: 4rem;
   background-color: var(--bg-d-l-theme);
@@ -17,7 +17,7 @@
   box-shadow: var(--shadow);
 }
 
-.colored-themes {
+.header-mobile .colored-themes {
   grid-area: ctheme;
   width: 4rem;
   background-color: var(--bg-modal);
@@ -28,6 +28,13 @@
 .dark-light-themes button {
   width: 2rem;
   height: 2rem;
+  border-radius: 50%;
+}
+
+.icon-moon,
+.icon-sun {
+  width: 1.5rem;
+  height: 1.5rem;
   border-radius: 50%;
 }
 

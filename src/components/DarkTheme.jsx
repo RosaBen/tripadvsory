@@ -1,5 +1,6 @@
 import clsx from "clsx";
 import { Sun, Moon } from "lucide-react";
+
 export default function DarkTheme({ toggled, setToggle }) {
   const btnClassSun = clsx("sun", toggled === "light" ? "btn-off" : "btn-on");
   const btnClassMoon = clsx("moon", toggled === "dark" ? "btn-off" : "btn-on");

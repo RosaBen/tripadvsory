@@ -39,5 +39,5 @@ body {
 .light-theme {
   --max-width-mobile: 375px;
   --max-width-tablet: 900px;
-  --max-width-desktop: 1200px;
+  --max-width-desktop: 1000px;
 }
